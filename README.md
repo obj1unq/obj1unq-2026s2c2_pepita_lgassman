@@ -61,8 +61,8 @@ Agregar a Pepón: Pepón es otra ave que puede comer el alpiste y la manzana y s
 
 Ejemplos:
 - al inicio está cansado
-- si tiene 30 de energía y come alpiste su nueva energía es 30 + 20/2 = 40. Ya no está cansado 
-- si tiene 30 de energía y vuela 3 km su nueva energía es: 30 - 20 - 2*3 = 4. Está cansado
+- si tiene 30 de energía y come alpiste su nueva energía es 30 + 25/2 = 42.5. Ya no está cansado 
+- si tiene 40.2 de energía y vuela 3 km su nueva energía es: 42.5 - 20 - 2*3 = 16.5 por lo tanto está cansado
 
 
 ### Ejercicio 5: Rebeca
@@ -99,11 +99,19 @@ Nota: Si rebeca está entrenando a pepita y se le pide nuevamente que entrene a 
 
 Teniendo en cuenta tu solución del problema, respondé las preguntas siguientes:
 1. ¿Qué métodos son consultas y cuáles son órdenes?
+ - lo marco en el código
 2. En cuanto a cada situación que manifiesta polimorfismo:
    
    a. ¿Cuál es el mensaje polimórfico y quién lo envía?
+   mensajes polimórficos:
+      - energiaQueAporta(), lo envía pepita
+      - comer(alimento), lo envía rebeca
    
    b. Considerando los objetos que entienden el mensaje polimórfico ¿Qué nombre le pondrías al **tipo polimórfico**?
+     -Tipo Alimento -> mensajes: energiaQueAporta()
+     -Tipo Ave -> mensajes: comer(alimento) 
    
    d. ¿Qué objetos implementan ese tipo?
+     -alpiste y manzana implementan el tipo Alimento
+     -pepita y pepon implementan  el tipo Ave
 
